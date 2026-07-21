@@ -1,6 +1,6 @@
 # wellcosta-dev / image-converter
 
-> Kostyál Árpád — [wellcosta.hu](https://wellcosta.hu)
+> Kostyál Árpád — [wellcosta.dev](https://wellcosta.dev)
 
 Universal image converter with a modern dark GUI. Convert between any image format with drag & drop support, batch processing, quality control, and optional resizing.
 
